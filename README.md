@@ -69,3 +69,22 @@ npm run audio               # (opcional) regenera trilha/efeitos seguindo a linh
 - Ilustrações: vetoriais, feitas em código, sem fotos de acontecimentos pessoais.
 - Fontes: Fraunces, Inter, Caveat e IBM Plex Mono (SIL Open Font License, via Fontsource).
 - Remotion: veja a [licença do Remotion](https://remotion.dev/license) (gratuita para uso individual/escolar).
+
+---
+
+# Curta 2: "Um dia de cada vez"
+
+Curta animado (3:17, 1920x1080, 30 fps) sobre uma adolescente de 15 anos, no 1º ano do ensino médio, com TDAH e ansiedade, ao longo de 2026.
+
+- Vídeo: `out/Um_Dia_De_Cada_Vez.mp4` · Legendas: `out/Um_Dia_De_Cada_Vez.srt` · Roteiro com tempos: `ROTEIRO_CURTA.md`
+- Código: `src/curta/` (`Girl.tsx` é a personagem, igual em todas as cenas; `scenesA.tsx` e `scenesB.tsx` são as 8 cenas; `Curta.tsx` junta cenas, legendas e áudio)
+- Narração: `public/curta/narracao/<cena>.mp3` (ElevenLabs, voz Jessica) · textos em `src/curta/narration.json`
+- Trilha e ambiências originais: `public/curta/audio/` (geradas por `scripts/curta/gen_music.py`)
+
+Para renderizar de novo:
+
+```bash
+npx remotion render UmDiaDeCadaVez out/Um_Dia_De_Cada_Vez.mp4
+```
+
+Se trocar os áudios da narração, rode `python3 scripts/curta/build_timeline.py` (recalcula os tempos), `python3 scripts/curta/gen_music.py` (ajusta a trilha) e `npx tsx scripts/curta/gen-srt.ts` (legendas e roteiro). A personagem pode ser vista em todas as poses na composição `PersonagemReferencia`.

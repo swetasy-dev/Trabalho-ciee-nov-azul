@@ -2,6 +2,9 @@ import React from 'react';
 import {CalculateMetadataFunction, Composition, staticFile} from 'remotion';
 import {DURATION_FRAMES, FPS, NARRATION, SCENES} from './data/script';
 import {EmTempos, VideoProps} from './Video';
+import {CharacterSheet} from './curta/CharacterSheet';
+import {Curta} from './curta/Curta';
+import {DURATION_FRAMES as CURTA_FRAMES} from './curta/timeline';
 
 /** Verifica se um arquivo existe na pasta public/ */
 const exists = async (path: string) => {
@@ -52,6 +55,7 @@ const calculateMetadata: CalculateMetadataFunction<VideoProps> = async ({props})
 };
 
 export const RemotionRoot: React.FC = () => (
+  <>
   <Composition
     id="EmTempos2026"
     component={EmTempos}
@@ -67,4 +71,7 @@ export const RemotionRoot: React.FC = () => (
     } as VideoProps}
     calculateMetadata={calculateMetadata}
   />
+  <Composition id="UmDiaDeCadaVez" component={Curta} durationInFrames={CURTA_FRAMES} fps={30} width={1920} height={1080} />
+  <Composition id="PersonagemReferencia" component={CharacterSheet} durationInFrames={90} fps={30} width={1920} height={1080} />
+  </>
 );
