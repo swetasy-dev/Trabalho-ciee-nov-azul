@@ -1,0 +1,9 @@
+Coloque aqui suas fotos/vídeos reais (opcional). O nome do arquivo = id da cena:
+
+  abertura.jpg   p1-q1.jpg  p1-q2.jpg  p1-q3.jpg  p1-q4.jpg
+                 p2-q1.mp4  p2-q2.jpg  p2-q3.jpg  p2-q4.jpg
+
+Formatos aceitos: mp4, mov, webm, jpg, jpeg, png, webp.
+Se o arquivo existir, ele substitui a ilustração daquela cena (a pergunta,
+as legendas e o visual de filme continuam por cima). Vídeos entram sem som.
+Se não existir, a ilustração animada é usada.

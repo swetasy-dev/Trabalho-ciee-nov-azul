@@ -1,0 +1,30 @@
+{
+  "name": "em-tempos-2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vídeo reflexivo 'Em tempos... O que vivemos e o que nos move?' (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render EmTempos2026 out/Em_Tempos_2026.mp4",
+    "still": "remotion still EmTempos2026 out/frame.png --frame=100",
+    "srt": "tsx scripts/gen-srt.ts",
+    "audio": "python3 scripts/gen_audio.py",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/inter": "^5.3.1",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

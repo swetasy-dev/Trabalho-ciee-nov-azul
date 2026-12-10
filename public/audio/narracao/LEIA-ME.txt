@@ -1,0 +1,19 @@
+NARRAÇÃO — duas opções (o vídeo detecta sozinho na hora de renderizar):
+
+A) Um arquivo só, com o vídeo inteiro (3 min, alinhado com 00:00):
+     public/audio/narracao.mp3   (ou .wav / .m4a)
+
+B) Um arquivo por bloco, nesta pasta. Cada um começa a tocar no tempo do bloco
+   (veja ROTEIRO.md). Comece a falar logo no início do arquivo (sem silêncio).
+     01-abertura.mp3          (00:04.6)
+     02-p1-manchete.mp3       (00:24.3)
+     03-p1-dificil.mp3        (00:37.3)
+     04-p1-mudancas.mp3       (00:53.8)
+     05-p1-planos.mp3         (01:08.4)
+     06-p2-plano.mp3          (01:25.7)
+     07-p2-oportunidade.mp3   (01:41.7)
+     08-p2-decisao.mp3        (02:00.7)
+     09-p2-direcao.mp3        (02:20.3)
+     10-encerramento.mp3      (02:37.5)
+
+Com narração presente, a trilha abaixa sozinha (ducking) enquanto a voz fala.
