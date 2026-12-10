@@ -4,6 +4,7 @@ import {DURATION_FRAMES, FPS, NARRATION, SCENES} from './data/script';
 import {EmTempos, VideoProps} from './Video';
 import {CharacterSheet} from './curta/CharacterSheet';
 import {Curta} from './curta/Curta';
+import {Marcos, MARCOS_FRAMES} from './marcos/Marcos';
 import {DURATION_FRAMES as CURTA_FRAMES} from './curta/timeline';
 
 /** Verifica se um arquivo existe na pasta public/ */
@@ -72,6 +73,7 @@ export const RemotionRoot: React.FC = () => (
     calculateMetadata={calculateMetadata}
   />
   <Composition id="UmDiaDeCadaVez" component={Curta} durationInFrames={CURTA_FRAMES} fps={30} width={1920} height={1080} />
+  <Composition id="Marcos" component={Marcos} durationInFrames={MARCOS_FRAMES} fps={30} width={1920} height={1080} />
   <Composition id="PersonagemReferencia" component={CharacterSheet} durationInFrames={90} fps={30} width={1920} height={1080} />
   </>
 );

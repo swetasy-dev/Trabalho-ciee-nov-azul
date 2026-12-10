@@ -1,0 +1,43 @@
+{
+  "duration": 120,
+  "scenes": [
+    {"id": "s1", "from": 0, "to": 20, "title": "A tempestade não derrubou a casa"},
+    {"id": "s2", "from": 20, "to": 45, "title": "Conflitos, luto e a nova rotina"},
+    {"id": "s3", "from": 45, "to": 75, "title": "Recalcular a rota"},
+    {"id": "s4", "from": 75, "to": 100, "title": "Adaptar sem abandonar"},
+    {"id": "s5", "from": 100, "to": 120, "title": "Um dia de cada vez"}
+  ],
+  "lightning": [1.6, 4.9, 8.2, 12.4],
+  "interior": 10.4,
+  "clear": 15.2,
+  "titleIn": 2.6,
+  "shots": {
+    "camp": [20, 26.6],
+    "memorial": [26.2, 32.6],
+    "hearth": [32.2, 35.6],
+    "tools": [35.2, 38.8],
+    "village": [38.4, 45],
+    "map": [45, 62.4],
+    "ridge": [62, 68.6],
+    "sketch": [68.2, 75],
+    "bridge": [75, 87],
+    "workshop": [86.6, 100],
+    "road": [100, 110.8],
+    "overlook": [110.4, 120]
+  },
+  "walks": [
+    {"from": 21.0, "to": 26.6, "period": 1.15},
+    {"from": 75.2, "to": 78.4, "period": 1.15},
+    {"from": 83.6, "to": 87.0, "period": 1.15},
+    {"from": 100.0, "to": 110.4, "period": 1.2},
+    {"from": 110.4, "to": 112.6, "period": 1.3}
+  ],
+  "toolsHung": [35.8, 36.5, 37.2, 37.9],
+  "mapDraw": [48.2, 54.6],
+  "routesBC": [56.4, 61.4],
+  "sketch": [69.4, 74.0],
+  "workshop": {"tryFit": [88.0, 89.0, 89.8], "keep": [90.8, 91.6], "redraw": [92.4, 95.4], "fit": 96.6, "taps": [97.4, 97.9, 98.4]},
+  "touchStone": 114.2,
+  "breath": 115.4,
+  "fadeOut": 117.6
+}

@@ -88,3 +88,19 @@ npx remotion render UmDiaDeCadaVez out/Um_Dia_De_Cada_Vez.mp4
 ```
 
 Se trocar os áudios da narração, rode `python3 scripts/curta/build_timeline.py` (recalcula os tempos), `python3 scripts/curta/gen_music.py` (ajusta a trilha) e `npx tsx scripts/curta/gen-srt.ts` (legendas e roteiro). A personagem pode ser vista em todas as poses na composição `PersonagemReferencia`.
+
+---
+
+# Curta 3: "Marcos"
+
+Curta medieval de 2:00 (1920x1080, 30 fps, faixas de cinema 2.39:1): um jovem que acabou de deixar a guarda atravessa a tempestade, o luto, a nova rotina e aprende a recalcular a rota, um dia de cada vez. Sem narração: só ambiência e trilha.
+
+- Vídeo: `out/Marcos.mp4`
+- Código: `src/marcos/` (`Hero.tsx` é o Marcos, igual em todas as cenas; `scenes1.tsx` tem as partes I–II; `scenes2.tsx` tem as partes III–V; `events.json` guarda todos os tempos)
+- Som: `public/marcos/audio/marcos_mix.wav`, gerado por `python3 scripts/marcos/gen_audio.py`. Vento, chuva, trovões, fogo, passos na lama, oficina, água corrente, alaúde, violoncelo e percussão, tudo sintetizado do zero e sincronizado com `events.json`.
+
+Para mudar tempos: edite `src/marcos/events.json`, rode `python3 scripts/marcos/gen_audio.py` e renderize:
+
+```bash
+npx remotion render Marcos out/Marcos.mp4
+```
