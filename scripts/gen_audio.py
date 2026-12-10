@@ -27,6 +27,19 @@ os.makedirs(TEX, exist_ok=True)
 rng = np.random.default_rng(2026)
 
 
+def load_timeline():
+    """lê os tempos das cenas de src/data/script.ts (via tsx)"""
+    import json
+    import subprocess
+
+    code = "import {SCENES} from './src/data/script'; console.log(JSON.stringify(Object.fromEntries(SCENES.map(s=>[s.id,[s.from,s.to]]))))"
+    out = subprocess.check_output(["npx", "tsx", "-e", code], cwd=ROOT, text=True)
+    return json.loads(out.strip().splitlines()[-1])
+
+
+TL = load_timeline()
+
+
 # --------------------------------------------------------------------------
 # utilidades
 # --------------------------------------------------------------------------
@@ -197,17 +210,23 @@ def make_music():
         (48, [52, 55, 59, 64]),  # Cmaj7  E G B E
     ]
 
+    title_end = TL["abertura-titulo"][1]
+    beat_in = TL["p1-q1"][0]
+    break_in = TL["capitulo-2"][0] - 2.6
+    break_out = TL["capitulo-2"][1] - 0.4
+    outro = TL["encerramento"][0] - 0.8
+
     def section_gain(t):
         # retorna (keys, pad, bass, drums, bells)
-        if t < 4.2:
+        if t < title_end:
             return 0.0, 0.8, 0.0, 0.0, 0.0
-        if t < 21.5:
+        if t < beat_in:
             return 0.8, 0.7, 0.35, 0.0, 0.0
-        if t < 77.5:
+        if t < break_in:
             return 0.85, 0.55, 0.9, 1.0, 0.0
-        if t < 83.0:
+        if t < break_out:
             return 0.5, 0.9, 0.0, 0.0, 0.0  # respiro / transição de capítulo
-        if t < 155.5:
+        if t < outro:
             return 0.85, 0.55, 0.95, 1.0, 1.0
         if t < 172:
             return 0.75, 0.8, 0.4, 0.0, 0.6

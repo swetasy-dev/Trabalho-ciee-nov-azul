@@ -69,14 +69,16 @@ const SceneRenderer: React.FC<{scene: SceneDef; media?: string}> = ({scene, medi
 // ---------------------------------------------------------------------------
 type Sfx = {at: number; file: string; volume?: number};
 
+const sceneAt = (id: string) => SCENES.find((x) => x.id === id)!.from;
+
 const buildSfx = (): Sfx[] => {
   const list: Sfx[] = [
     {at: 0.2, file: 'shimmer', volume: 0.35},
-    {at: 6.4, file: 'whoosh', volume: 0.6}, // jornal girando
-    {at: 19.4, file: 'swoosh_soft', volume: 0.5},
-    {at: 77.2, file: 'riser', volume: 0.55},
-    {at: 80.0, file: 'impact', volume: 0.6},
-    {at: 157.2, file: 'swoosh_soft', volume: 0.4},
+    {at: sceneAt('abertura') + 2.2, file: 'whoosh', volume: 0.6}, // jornal girando
+    {at: sceneAt('capitulo-1') - 0.1, file: 'swoosh_soft', volume: 0.5},
+    {at: sceneAt('capitulo-2') - 2.8, file: 'riser', volume: 0.55},
+    {at: sceneAt('capitulo-2'), file: 'impact', volume: 0.6},
+    {at: sceneAt('encerramento') + 0.2, file: 'swoosh_soft', volume: 0.4},
     {at: FINAL_TITLE_AT - 0.3, file: 'shimmer', volume: 0.55},
   ];
   for (const s of SCENES) {

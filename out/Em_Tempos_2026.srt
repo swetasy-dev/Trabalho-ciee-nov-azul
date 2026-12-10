@@ -1,171 +1,171 @@
 1
-00:00:04,600 --> 00:00:07,308
+00:00:04,000 --> 00:00:06,572
 Se 2026 fosse uma notícia de jornal,
 
 2
-00:00:07,458 --> 00:00:11,907
+00:00:06,622 --> 00:00:10,460
 provavelmente seria alguma coisa como: mais um ano de mudanças,
 
 3
-00:00:12,057 --> 00:00:16,184
+00:00:10,510 --> 00:00:15,116
 desafios, surpresas e algumas situações que ninguém pediu,
 
 4
-00:00:16,334 --> 00:00:19,300
+00:00:15,166 --> 00:00:17,700
 mas que acabaram ensinando alguma coisa.
 
 5
-00:00:24,300 --> 00:00:27,987
+00:00:22,150 --> 00:00:27,754
 2026: um ano de mudanças, aprendizados e novas experiências.
 
 6
-00:00:28,337 --> 00:00:31,019
+00:00:27,804 --> 00:00:30,233
 Nem tudo aconteceu como a gente imaginava,
 
 7
-00:00:31,169 --> 00:00:34,800
+00:00:30,283 --> 00:00:34,010
 mas muita coisa acabou contribuindo para nosso crescimento.
 
 8
-00:00:37,300 --> 00:00:41,122
+00:00:36,260 --> 00:00:40,347
 Coisas que antes pareciam complicadas, como organizar melhor o tempo,
 
 9
-00:00:41,272 --> 00:00:44,125
+00:00:40,397 --> 00:00:43,898
 lidar com responsabilidades e ter mais iniciativa,
 
 10
-00:00:44,275 --> 00:00:46,314
+00:00:43,948 --> 00:00:46,742
 hoje ficaram um pouco mais fáceis.
 
 11
-00:00:46,664 --> 00:00:49,110
+00:00:47,273 --> 00:00:49,839
 A gente percebe que melhora quando pratica
 
 12
-00:00:49,260 --> 00:00:51,400
+00:00:49,889 --> 00:00:52,530
 e não desiste na primeira tentativa.
 
 13
-00:00:53,800 --> 00:00:55,911
+00:00:54,780 --> 00:00:57,521
 Algumas mudanças aconteceram sem aviso.
 
 14
-00:00:56,261 --> 00:00:58,371
+00:00:57,571 --> 00:01:00,654
 Novas responsabilidades, oportunidades,
 
 15
-00:00:58,521 --> 00:01:01,757
+00:01:00,704 --> 00:01:05,524
 pessoas e até mudanças na maneira de enxergar certas situações.
 
 16
-00:01:02,107 --> 00:01:06,000
+00:01:05,574 --> 00:01:10,680
 Às vezes, aquilo que a gente não planejava acaba abrindo caminhos diferentes.
 
 17
-00:01:08,400 --> 00:01:11,038
+00:01:12,930 --> 00:01:15,256
 Aprendemos que nem tudo depende da gente.
 
 18
-00:01:11,388 --> 00:01:13,576
+00:01:15,306 --> 00:01:17,635
 Às vezes é preciso ter paciência,
 
 19
-00:01:13,726 --> 00:01:16,420
+00:01:17,685 --> 00:01:20,643
 mudar a estratégia e entender que errar ou
 
 20
-00:01:16,570 --> 00:01:19,600
+00:01:20,693 --> 00:01:24,490
 precisar recomeçar também faz parte do processo.
 
 21
-00:01:25,700 --> 00:01:28,849
+00:01:29,340 --> 00:01:33,624
 Primeiro, respirar e parar de achar que tudo acabou.
 
 22
-00:01:29,199 --> 00:01:33,379
+00:01:33,674 --> 00:01:38,336
 Um plano dar errado não significa que o objetivo também precisa acabar.
 
 23
-00:01:33,729 --> 00:01:36,118
+00:01:38,386 --> 00:01:40,523
 A gente pode analisar o que aconteceu,
 
 24
-00:01:36,268 --> 00:01:39,200
+00:01:40,573 --> 00:01:44,100
 procurar alternativas e tentar de outra maneira.
 
 25
-00:01:41,700 --> 00:01:45,317
+00:01:46,350 --> 00:01:49,666
 É normal ficar inseguro quando aparece alguma coisa nova.
 
 26
-00:01:45,667 --> 00:01:49,685
+00:01:49,716 --> 00:01:53,746
 Mas, se a gente esperar estar completamente preparado para tudo,
 
 27
-00:01:49,835 --> 00:01:51,328
+00:01:53,796 --> 00:01:55,651
 talvez nunca comece.
 
 28
-00:01:51,678 --> 00:01:54,319
+00:01:55,701 --> 00:01:58,559
 O importante é dar um passo de cada vez,
 
 29
-00:01:54,469 --> 00:01:58,200
+00:01:58,609 --> 00:02:02,310
 aprender durante o caminho e pedir ajuda quando necessário.
 
 30
-00:02:00,700 --> 00:02:03,242
+00:02:04,560 --> 00:02:07,120
 Nem sempre temos todas as respostas.
 
 31
-00:02:03,592 --> 00:02:06,376
+00:02:07,170 --> 00:02:09,678
 Então precisamos analisar o que sabemos,
 
 32
-00:02:06,526 --> 00:02:10,945
+00:02:09,728 --> 00:02:14,109
 pensar nas possíveis consequências e escolher com responsabilidade.
 
 33
-00:02:11,295 --> 00:02:14,503
+00:02:14,159 --> 00:02:17,332
 O importante é não decidir apenas por impulso e
 
 34
-00:02:14,653 --> 00:02:17,800
+00:02:17,382 --> 00:02:20,710
 estar preparado para ajustar a decisão depois.
 
 35
-00:02:20,300 --> 00:02:23,277
+00:02:22,960 --> 00:02:25,342
 Eu acho que não devemos confundir persistência
 
 36
-00:02:23,427 --> 00:02:26,289
+00:02:25,392 --> 00:02:28,321
 com insistir em algo que já não faz sentido.
 
 37
-00:02:26,639 --> 00:02:30,418
+00:02:28,448 --> 00:02:32,886
 Nossos objetivos podem mudar, e isso não significa fracasso.
 
 38
-00:02:30,768 --> 00:02:33,859
+00:02:33,125 --> 00:02:35,961
 Precisamos reconhecer quando é hora de continuar
 
 39
-00:02:34,009 --> 00:02:36,700
+00:02:36,011 --> 00:02:38,550
 e quando é melhor escolher outro caminho.
 
 40
-00:02:37,500 --> 00:02:42,218
+00:02:39,000 --> 00:02:43,781
 No fim, talvez 2026 não tenha sido exatamente como a gente imaginou.
 
 41
-00:02:42,568 --> 00:02:47,413
+00:02:43,831 --> 00:02:48,695
 Mas cada dificuldade, mudança e oportunidade trouxe algum aprendizado.
 
 42
-00:02:47,763 --> 00:02:52,416
+00:02:48,745 --> 00:02:53,001
 Porque, no final das contas, não é só sobre chegar onde planejamos.
 
 43
-00:02:52,766 --> 00:02:56,400
+00:02:53,051 --> 00:02:56,520
 É também sobre quem nos tornamos durante o caminho.

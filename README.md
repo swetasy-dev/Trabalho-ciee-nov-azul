@@ -37,13 +37,12 @@ out/                  ← vídeo final e legendas
 
 ## Narração
 
-Nenhuma ferramenta de voz estava disponível na produção, então **o vídeo foi renderizado com trilha, efeitos e legendas, e a narração ficou preparada para gravação**:
+A narração foi gerada no **ElevenLabs** (voz *Liam*, modelo `eleven_multilingual_v2`), um arquivo por bloco, em `public/audio/narracao/01-abertura.mp3` … `10-encerramento.mp3`. Os silêncios das pontas foram cortados e a fala foi acelerada 3% para caber em 3:00.
 
-1. Grave lendo o `ROTEIRO.md` (cada bloco tem o tempo de início e a duração; o ritmo é de conversa, ~2,4 palavras/s). Dá para gravar olhando o próprio vídeo, que já mostra as legendas no tempo certo.
-2. Salve **um arquivo único** `public/audio/narracao.mp3` (3 min, começando em 00:00) **ou** **um arquivo por bloco** em `public/audio/narracao/` (nomes em `LEIA-ME.txt`).
-3. Renderize de novo. O projeto detecta os arquivos sozinho e abaixa a trilha (ducking) enquanto a voz fala.
-
-Se a sua fala ficar mais longa ou mais curta que a janela, ajuste `start`/`end` do bloco em `src/data/script.ts` (as legendas e as animações sincronizadas acompanham) e rode `npm run srt`.
+- `src/data/narration-timing.json` guarda a duração de cada bloco e o tempo de cada letra. As legendas e as animações sincronizadas usam esses tempos.
+- `python3 scripts/relayout.py` recalcula a linha do tempo (`src/data/script.ts`) a partir dessas durações.
+- Para trocar a voz por uma gravação própria, substitua os arquivos (mesmos nomes) ou coloque um arquivo único `public/audio/narracao.mp3`, que tem prioridade. Os textos para gravar estão em `NARRACAO_ELEVENLABS.md`. Se o texto de um bloco mudar, as legendas desse bloco voltam a usar a divisão proporcional.
+- Com narração presente, a trilha abaixa sozinha (ducking) enquanto a voz fala.
 
 ## Como editar e renderizar
 
@@ -52,7 +51,7 @@ npm install                 # uma vez
 npm run studio              # abre o Remotion Studio para ver e editar ao vivo
 npm run render              # gera out/Em_Tempos_2026.mp4 (qualidade máxima, CRF 18: ~700 MB por causa da granulação)
 npm run srt                 # regenera out/Em_Tempos_2026.srt e ROTEIRO.md
-npm run audio               # (opcional) regenera trilha/efeitos — requer python3 + numpy + scipy + pillow
+npm run audio               # (opcional) regenera trilha/efeitos seguindo a linha do tempo — requer python3 + numpy + scipy + pillow
 ```
 
 - **Textos/tempos:** `src/data/script.ts`.
@@ -65,6 +64,7 @@ npm run audio               # (opcional) regenera trilha/efeitos — requer pyth
 
 ## Créditos
 
+- Narração: voz sintética do ElevenLabs (Liam).
 - Trilha e efeitos sonoros: originais, sintetizados em `scripts/gen_audio.py`.
 - Ilustrações: vetoriais, feitas em código, sem fotos de acontecimentos pessoais.
 - Fontes: Fraunces, Inter, Caveat e IBM Plex Mono (SIL Open Font License, via Fontsource).
