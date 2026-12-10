@@ -6,7 +6,7 @@ Mini-documentário de **3 minutos** (180 s · 1920x1080 · 30 fps · 5400 frames
 
 | Item | Onde |
 |---|---|
-| Vídeo final | `out/Em_Tempos_2026.mp4` |
+| Vídeo final | `out/Em_Tempos_2026.mp4` (H.264 ~3,6 Mbps + AAC 192k, ~85 MB) |
 | Legendas (pt-BR) | `out/Em_Tempos_2026.srt` (também queimadas no vídeo) |
 | Roteiro com timestamps | `ROTEIRO.md` |
 | Projeto editável | este repositório |
@@ -50,7 +50,7 @@ Se a sua fala ficar mais longa ou mais curta que a janela, ajuste `start`/`end` 
 ```bash
 npm install                 # uma vez
 npm run studio              # abre o Remotion Studio para ver e editar ao vivo
-npm run render              # gera out/Em_Tempos_2026.mp4
+npm run render              # gera out/Em_Tempos_2026.mp4 (qualidade máxima, CRF 18: ~700 MB por causa da granulação)
 npm run srt                 # regenera out/Em_Tempos_2026.srt e ROTEIRO.md
 npm run audio               # (opcional) regenera trilha/efeitos — requer python3 + numpy + scipy + pillow
 ```
