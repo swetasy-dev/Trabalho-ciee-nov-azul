@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-from gerar_kahoot import CONCLUSAO, PERGUNTAS
+from gerar_kahoot import CONCLUSAO, PERGUNTAS, SELECIONADAS, TODAS_PERGUNTAS
 
 e = html.escape
 
@@ -29,7 +29,7 @@ IMG = {
     "plano": ("/_blob/e360561d85804c7ed09478024a1e7c44", "Homem sorrindo e aplaudindo diante de um quadro-negro com a palavra Plan e setas desenhadas"),
     "rede": ("/_blob/dfdaa9307b84970f717864ec84f2dfc4", "Mãos segurando um globo cercado por bonecos de papel coloridos de mãos dadas"),
 }
-IMG_PERGUNTA = ["fila", "fila", "fila", "financas", "financas", "ansiedade",
+IMG_TODAS = ["fila", "fila", "fila", "financas", "financas", "ansiedade",
                 "habilidades", "habilidades", "ideias", "ideias",
                 "bemestar", "rede", "bemestar",
                 "financas", "dinheiro", "ideia_caixa",
@@ -37,7 +37,8 @@ IMG_PERGUNTA = ["fila", "fila", "fila", "financas", "financas", "ansiedade",
                 "rede", "rede", "rede", "rede", "rede",
                 "ansiedade", "ansiedade", "ansiedade",
                 "ideia_caixa"]
-assert len(IMG_PERGUNTA) == len(PERGUNTAS)
+assert len(IMG_TODAS) == len(TODAS_PERGUNTAS)
+IMG_PERGUNTA = [IMG_TODAS[i - 1] for i in SELECIONADAS]
 
 FORMAS = {
     "red": '<polygon points="15,3 28,27 2,27"/>',

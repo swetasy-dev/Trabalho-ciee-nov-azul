@@ -42,7 +42,7 @@ CONCLUSAO = [
 ]
 
 # Cada pergunta: (bloco, enunciado, [respostas], índice_correto (1-4), tempo_s, explicação, página do e-book)
-PERGUNTAS = [
+TODAS_PERGUNTAS = [
     # 1. O que é desemprego
     ("1. O que é desemprego",
      "Segundo o IBGE, quem é considerado desempregado?",
@@ -278,6 +278,10 @@ PERGUNTAS = [
      "Na conclusão, o profissional preparado reconhece os fatores que ameaçam o emprego porque conhece seus "
      "pontos fortes e fracos e estabelece metas e objetivos para a vida e a carreira, com olhar no futuro.", 22),
 ]
+
+# Seleção usada na aula: uma ou duas perguntas por bloco (números de TODAS_PERGUNTAS, a partir de 1).
+SELECIONADAS = [1, 6, 10, 11, 14, 17, 21, 28, 29]
+PERGUNTAS = [TODAS_PERGUNTAS[i - 1] for i in SELECIONADAS]
 
 TEMPOS_VALIDOS = {5, 10, 20, 30, 60, 90, 120, 240}
 
